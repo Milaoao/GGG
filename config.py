@@ -1,3 +1,1 @@
-import os
-
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+BOT_TOKEN = "8755332733:AAEzrGCQexQGlVX5mXdmJ_FyxebhvoZCJwo"
