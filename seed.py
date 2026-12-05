@@ -201,7 +201,7 @@ async def seed():
             await db.commit()
 
         for p in photos:
-            await add_photo(place_id, p)
+            #await add_photo(place_id, p)
 
     print("✅ База обновлена: Ленсовета, Большая Морская и Гастелло.")
 
