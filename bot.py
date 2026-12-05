@@ -4,7 +4,8 @@ from datetime import datetime
 
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
-from aiogram.types import Message, CallbackQuery, FSInputFile, InputMediaPhoto
+from aiogram.types import Message, CallbackQuery, InputMediaPhoto
+from aiogram.exceptions import TelegramBadRequest
 
 from config import BOT_TOKEN
 from keyboards import buildings_kb, places_kb, place_actions_kb, score_kb
@@ -22,7 +23,6 @@ BUILDING_NAMES = {
     "gastello": "Гастелло",
     "lensoveta": "Ленсовета",
 }
-
 
 async def build_place_card(place_id: int, user_id: int, photo_index: int = 0):
     place = await get_place(place_id)
@@ -62,7 +62,6 @@ async def build_place_card(place_id: int, user_id: int, photo_index: int = 0):
         "photo_index": photo_index,
     }
 
-
 # --- ХЭНДЛЕРЫ ---
 
 @dp.message(CommandStart())
@@ -75,25 +74,29 @@ async def cmd_start(message: Message):
         parse_mode="HTML"
     )
 
-
 @dp.callback_query(F.data.startswith("bld:"))
 async def choose_building(cb: CallbackQuery):
     building = cb.data.split(":")[1]
     places = await get_places_by_building(building)
 
     if not places:
-        await cb.message.edit_text(
-            "В этом корпусе пока нет добавленных мест 😔",
-            reply_markup=buildings_kb(),
-            parse_mode="HTML"
-        )
+        try:
+            await cb.message.edit_text(
+                "В этом корпусе пока нет добавленных мест 😔",
+                reply_markup=buildings_kb(),
+                parse_mode="HTML"
+            )
+        except TelegramBadRequest:
+            pass
         await cb.answer()
         return
 
     text = f"<b>Корпус {BUILDING_NAMES.get(building, building)}</b>\n\nВыбери место отдыха:"
-    await cb.message.edit_text(text, reply_markup=places_kb(places), parse_mode="HTML")
+    try:
+        await cb.message.edit_text(text, reply_markup=places_kb(places), parse_mode="HTML")
+    except TelegramBadRequest:
+        pass
     await cb.answer()
-
 
 @dp.callback_query(F.data == "back_buildings")
 async def back_to_buildings(cb: CallbackQuery):
@@ -104,19 +107,17 @@ async def back_to_buildings(cb: CallbackQuery):
     )
     await cb.answer()
 
-
 @dp.callback_query(F.data == "noop")
 async def noop(cb: CallbackQuery):
     await cb.answer()
 
-
 @dp.callback_query(F.data.startswith("place:"))
 async def show_place(cb: CallbackQuery):
     place_id = int(cb.data.split(":")[1])
-    card = await build_place_card(place_id, cb.from_user.id)
+    await cb.answer() # Сразу гасим кнопку
 
+    card = await build_place_card(place_id, cb.from_user.id)
     if not card:
-        await cb.answer("Место не найдено", show_alert=True)
         return
 
     photos = card["photos"]
@@ -125,23 +126,14 @@ async def show_place(cb: CallbackQuery):
 
     if photos:
         await cb.message.delete()
-
-        # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-        photo_to_send = photos[0]
-        if not photo_to_send.startswith("AgAC"):  # Если это не file_id, а путь к файлу
-            photo_to_send = FSInputFile(photo_to_send)
-
         await cb.message.answer_photo(
-            photo=photo_to_send,
+            photo=photos[0], # Отправляем чистый ID
             caption=caption,
             reply_markup=kb,
             parse_mode="HTML"
         )
     else:
         await cb.message.edit_text(caption, reply_markup=kb, parse_mode="HTML")
-
-    await cb.answer()
-
 
 @dp.callback_query(F.data.startswith("ph:"))
 async def switch_photo(cb: CallbackQuery):
@@ -157,32 +149,27 @@ async def switch_photo(cb: CallbackQuery):
     if idx >= len(photos):
         idx = 0
 
-    # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-    photo_to_send = photos[idx]
-    if not photo_to_send.startswith("AgAC"):
-        photo_to_send = FSInputFile(photo_to_send)
-
     media = InputMediaPhoto(
-        media=photo_to_send,
+        media=photos[idx], # Отправляем чистый ID
         caption=card["caption"],
         parse_mode="HTML"
     )
     await cb.message.edit_media(media=media, reply_markup=card["keyboard"])
     await cb.answer()
 
-
 # --- ОЦЕНКА МЕСТА ---
 
 @dp.callback_query(F.data.startswith("rate:"))
 async def ask_rating(cb: CallbackQuery):
     place_id = int(cb.data.split(":")[1])
-    await cb.message.edit_caption(
-        caption="Поставь оценку месту (1 — плохо, 5 — отлично):",
-        reply_markup=score_kb("setrate", place_id),
-        parse_mode="HTML"
-    )
+    text = "Поставь оценку месту (1 — плохо, 5 — отлично):"
+    kb = score_kb("setrate", place_id)
+    
+    if cb.message.photo:
+        await cb.message.edit_caption(caption=text, reply_markup=kb, parse_mode="HTML")
+    else:
+        await cb.message.edit_text(text=text, reply_markup=kb, parse_mode="HTML")
     await cb.answer()
-
 
 @dp.callback_query(F.data.startswith("setrate:"))
 async def save_rating(cb: CallbackQuery):
@@ -198,13 +185,8 @@ async def save_rating(cb: CallbackQuery):
         return
 
     if card["photos"]:
-        # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-        photo_to_send = card["photos"][0]
-        if not photo_to_send.startswith("AgAC"):
-            photo_to_send = FSInputFile(photo_to_send)
-
         media = InputMediaPhoto(
-            media=photo_to_send,
+            media=card["photos"][0], # Чистый ID
             caption=card["caption"],
             parse_mode="HTML"
         )
@@ -214,19 +196,19 @@ async def save_rating(cb: CallbackQuery):
 
     await cb.answer(f"Оценка {score} сохранена!")
 
-
 # --- ОЦЕНКА ЗАНЯТОСТИ ---
 
 @dp.callback_query(F.data.startswith("occ:"))
 async def ask_occupancy(cb: CallbackQuery):
     place_id = int(cb.data.split(":")[1])
-    await cb.message.edit_caption(
-        caption="Насколько сейчас занято место?\n(1 — свободно, 5 — очень людно):",
-        reply_markup=score_kb("setocc", place_id),
-        parse_mode="HTML"
-    )
+    text = "Насколько сейчас занято место?\n(1 — свободно, 5 — очень людно):"
+    kb = score_kb("setocc", place_id)
+    
+    if cb.message.photo:
+        await cb.message.edit_caption(caption=text, reply_markup=kb, parse_mode="HTML")
+    else:
+        await cb.message.edit_text(text=text, reply_markup=kb, parse_mode="HTML")
     await cb.answer()
-
 
 @dp.callback_query(F.data.startswith("setocc:"))
 async def save_occupancy(cb: CallbackQuery):
@@ -242,13 +224,8 @@ async def save_occupancy(cb: CallbackQuery):
         return
 
     if card["photos"]:
-        # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-        photo_to_send = card["photos"][0]
-        if not photo_to_send.startswith("AgAC"):
-            photo_to_send = FSInputFile(photo_to_send)
-
         media = InputMediaPhoto(
-            media=photo_to_send,
+            media=card["photos"][0], # Чистый ID
             caption=card["caption"],
             parse_mode="HTML"
         )
@@ -257,7 +234,6 @@ async def save_occupancy(cb: CallbackQuery):
         await cb.message.edit_text(card["caption"], reply_markup=card["keyboard"], parse_mode="HTML")
 
     await cb.answer("Занятость записана!")
-
 
 # --- НАЗАД К СПИСКУ МЕСТ ---
 
@@ -285,19 +261,6 @@ async def back_to_places(cb: CallbackQuery):
 
     await cb.answer()
 
-
-# --- НОВЫЙ ХЭНДЛЕР ДЛЯ ПОЛУЧЕНИЯ ID ФОТО (ДЛЯ ТЕСТА) ---
-# <--- ДОБАВЛЕНО: Этот хэндлер будет отвечать кодом, если ты отправишь боту картинку
-@dp.message(F.photo)
-async def get_photo_id(message: Message):
-    file_id = message.photo[-1].file_id
-    await message.answer(
-        f"<b>ID этого фото:</b>\n\n<code>{file_id}</code>\n\n"
-        "Скопируй его в блокнот.",
-        parse_mode="HTML"
-    )
-
-
 # --- ЗАПУСК ---
 
 async def main():
@@ -306,7 +269,6 @@ async def main():
     await seed()
     print("Бот запускается... Нажми Ctrl+C чтобы остановить.")
     await dp.start_polling(bot)
-
 
 if __name__ == "__main__":
     asyncio.run(main())
