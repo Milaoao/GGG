@@ -114,48 +114,80 @@ async def noop(cb: CallbackQuery):
 @dp.callback_query(F.data.startswith("place:"))
 async def show_place(cb: CallbackQuery):
     place_id = int(cb.data.split(":")[1])
-    await cb.answer() # Сразу гасим кнопку
 
     card = await build_place_card(place_id, cb.from_user.id)
     if not card:
+        await cb.answer("Место не найдено", show_alert=True)
         return
 
     photos = card["photos"]
-    caption = card["caption"]
-    kb = card["keyboard"]
 
-    if photos:
+    try:
+        if photos:
+            # Сначала отправляем карточку, не удаляя список
+            await cb.message.answer_photo(
+                photo=photos[0],
+                caption=card["caption"],
+                reply_markup=card["keyboard"],
+                parse_mode="HTML"
+            )
+        else:
+            await cb.message.answer(
+                card["caption"],
+                reply_markup=card["keyboard"],
+                parse_mode="HTML"
+            )
+
+        # Удаляем список только после успешной отправки карточки
         await cb.message.delete()
-        await cb.message.answer_photo(
-            photo=photos[0], # Отправляем чистый ID
-            caption=caption,
-            reply_markup=kb,
-            parse_mode="HTML"
+        await cb.answer()
+
+    except TelegramBadRequest as e:
+        print(f"Ошибка открытия места {place_id}: {e}")
+        await cb.answer(
+            "Не удалось загрузить фото. Проверь file_id фотографий.",
+            show_alert=True
         )
-    else:
-        await cb.message.edit_text(caption, reply_markup=kb, parse_mode="HTML")
 
 @dp.callback_query(F.data.startswith("ph:"))
 async def switch_photo(cb: CallbackQuery):
     _, place_id_s, idx_s = cb.data.split(":")
-    place_id, idx = int(place_id_s), int(idx_s)
+    place_id = int(place_id_s)
+    idx = int(idx_s)
 
-    card = await build_place_card(place_id, cb.from_user.id, photo_index=idx)
+    card = await build_place_card(
+        place_id,
+        cb.from_user.id,
+        photo_index=idx
+    )
+
     if not card or not card["photos"]:
         await cb.answer("Фото нет", show_alert=True)
         return
 
     photos = card["photos"]
-    if idx >= len(photos):
-        idx = 0
+    idx = idx % len(photos)
 
-    media = InputMediaPhoto(
-        media=photos[idx], # Отправляем чистый ID
-        caption=card["caption"],
-        parse_mode="HTML"
-    )
-    await cb.message.edit_media(media=media, reply_markup=card["keyboard"])
-    await cb.answer()
+    try:
+        media = InputMediaPhoto(
+            media=photos[idx],
+            caption=card["caption"],
+            parse_mode="HTML"
+        )
+
+        await cb.message.edit_media(
+            media=media,
+            reply_markup=card["keyboard"]
+        )
+
+        await cb.answer()
+
+    except TelegramBadRequest as e:
+        print(f"Ошибка переключения фото места {place_id}: {e}")
+        await cb.answer(
+            "Не удалось загрузить фотографию.",
+            show_alert=True
+        )
 
 # --- ОЦЕНКА МЕСТА ---
 
@@ -265,8 +297,6 @@ async def back_to_places(cb: CallbackQuery):
 
 async def main():
     await init_db()
-    from seed import seed
-    await seed()
     print("Бот запускается... Нажми Ctrl+C чтобы остановить.")
     await dp.start_polling(bot)
 
