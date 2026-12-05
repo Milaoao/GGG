@@ -26,6 +26,16 @@ BUILDING_NAMES = {
     "lensoveta": "Ленсовета",
 }
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+
+def get_local_photo(path: str) -> FSInputFile:
+    full_path = os.path.join(BASE_DIR, path)
+
+    if not os.path.isfile(full_path):
+        raise FileNotFoundError(f"Фотография не найдена: {full_path}")
+
+    return FSInputFile(full_path)
 
 async def build_place_card(place_id: int, user_id: int, photo_index: int = 0):
     place = await get_place(place_id)
@@ -129,10 +139,7 @@ async def show_place(cb: CallbackQuery):
     if photos:
         await cb.message.delete()
 
-        # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-        photo_to_send = photos[0]
-        if not photo_to_send.startswith("AgAC"):  # Если это не file_id, а путь к файлу
-            photo_to_send = FSInputFile(photo_to_send)
+        photo_to_send = get_local_photo(photos[0])
 
         await cb.message.answer_photo(
             photo=photo_to_send,
@@ -160,10 +167,7 @@ async def switch_photo(cb: CallbackQuery):
     if idx >= len(photos):
         idx = 0
 
-    # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-    photo_to_send = photos[idx]
-    if not photo_to_send.startswith("AgAC"):
-        photo_to_send = FSInputFile(photo_to_send)
+    photo_to_send = get_local_photo(photos[idx])
 
     media = InputMediaPhoto(
         media=photo_to_send,
@@ -201,10 +205,7 @@ async def save_rating(cb: CallbackQuery):
         return
 
     if card["photos"]:
-        # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-        photo_to_send = card["photos"][0]
-        if not photo_to_send.startswith("AgAC"):
-            photo_to_send = FSInputFile(photo_to_send)
+        photo_to_send = get_local_photo(card["photos"][0])
 
         media = InputMediaPhoto(
             media=photo_to_send,
@@ -245,10 +246,7 @@ async def save_occupancy(cb: CallbackQuery):
         return
 
     if card["photos"]:
-        # <--- ИЗМЕНЕНО: Проверяем, file_id это или путь к файлу
-        photo_to_send = card["photos"][0]
-        if not photo_to_send.startswith("AgAC"):
-            photo_to_send = FSInputFile(photo_to_send)
+        photo_to_send = get_local_photo(card["photos"][0])
 
         media = InputMediaPhoto(
             media=photo_to_send,
