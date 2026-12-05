@@ -308,7 +308,6 @@ async def get_photo_id(message: Message):
 # --- ЗАПУСК ---
 
 async def main():
-    await init_db()
     from seed import seed
     await seed()
     print("Бот запускается... Нажми Ctrl+C чтобы остановить.")
