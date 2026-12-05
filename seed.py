@@ -12,7 +12,8 @@ PLACES = [
         "1 корпус, 1 этаж",
         "🪑 Зона у прохода",
         "Скамейки, автоматы с едой и кофе.",
-        ["photos/lensoveta_1a.jpg"],
+        ["AgACAgIAAxkBAAIBB2sUHBPteviYMKuqW0PVvl3iioxvAAJwKmsbmcCgSIttyJ8IUzkVAQADAgADeQADPQQ
+"],
     ),
     (
         "lensoveta",
@@ -22,7 +23,10 @@ PLACES = [
         "🕘 Пн–Сб 9:00–19:00 · Вс — выходной\n\n"
         "Розетки, микроволновка, много столиков, приятная музыка. "
         "Можно купить перекус и кофе.",
-        ["photos/lensoveta_2a.jpg", "photos/lensoveta_2b.jpg", "photos/lensoveta_2c.jpg"],
+        ["AgACAgIAAxkBAAIBCWsUHC0GnxqOH0PiqktFfFRVqkwoAAJxKmsbmcCgSBcM1VrWq1UwAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBC2sUHDRDrJho8YCDqlpiTCYjEdElAAJyKmsbmcCgSDhI9MLC3rRUAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBDWsUHDoTK24fueFhXKuX3QkC__UvAAJzKmsbmcCgSI6Ek8XJxb1XAQADAgADeQADPQQ
+"],
     ),
 
     (
@@ -31,7 +35,9 @@ PLACES = [
         "2 корпус, 1 этаж",
         "🐠 Зона отдыха у входа",
         "Аквариум с рыбками, два банкомата, пара мест.",
-        ["photos/lensoveta_5a.jpg", "photos/lensoveta_5b.jpg"],
+        ["AgACAgIAAxkBAAIBD2sUHEo8GFKbHbsaQPhRyuP1odCdAAJ1KmsbmcCgSE_p8by5txBLAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBEWsUHE-F9TK8xXpBTrdF7NJCwLVeAAJ2KmsbmcCgSDsbv1L0AglrAQADAgADeQADPQQ
+"],
     ),
     (
         "lensoveta",
@@ -39,7 +45,9 @@ PLACES = [
         "2 корпус, 1 этаж",
         "🤝 Профком",
         "Розетки, можно приятно провести время с другими студентами.",
-        ["photos/lensoveta_6a.jpg", "photos/lensoveta_6b.jpg"],
+        ["AgACAgIAAxkBAAIBE2sUHF0NwA715dt4twfdAwqUZyP5AAJ3KmsbmcCgSAaqkqJLx882AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBFWsUHGKl5zu9qbGQTiHU_y7Y5Yu5AAJ4KmsbmcCgSC90NwABvAPFngEAAwIAA3kAAz0E
+"],
     ),
     (
         "lensoveta",
@@ -48,7 +56,10 @@ PLACES = [
         "🍽 Столовая",
         "🕘 Пн–Пт 10:00–16:30 · Сб 10:00–15:00\n\n"
         "Много столиков, можно купить перекус.",
-        ["photos/lensoveta_3a.jpg", "photos/lensoveta_3b.jpg", "photos/lensoveta_3c.jpg"],
+        ["AgACAgIAAxkBAAIBF2sUHHX6XznbgKJp7n3M-cMkfk_uAAJ5KmsbmcCgSBbzOfYXtpPGAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBGWsUHHp3c3Ad870Gedql-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBG2sUHH-Py1ZR4dFT3I2oXTHcQ6XDAAKAKmsbmcCgSPOuYKirWivqAQADAgADeQADPQQ
+"],
     ),
     (
         "lensoveta",
@@ -56,7 +67,8 @@ PLACES = [
         "3 корпус, 1 этаж",
         "📚 Читальный зал",
         "Много мест, настольные лампы, тихо.",
-        ["photos/lensoveta_4a.jpg"],
+        ["AgACAgIAAxkBAAIBHWsUHIra-0U6CxzlGOU-mSl40IYBAAKBKmsbmcCgSH34_Ywi6bvNAQADAgADeQADPQQ
+"],
     ),
 
     # --- БОЛЬШАЯ МОРСКАЯ ---
@@ -67,7 +79,10 @@ PLACES = [
         "1 корпус, 2 этаж",
         "📖 Библиотека",
         "Тихо, удобные диваны.",
-        ["photos/bm_3a.jpg", "photos/bm_3b.jpg", "photos/bm_3c.jpg"],
+        ["AgACAgIAAxkBAAIBH2sUHJ4Ls8bmXIvQIQvHmLU1Gx1GAAKCKmsbmcCgSJrThlBC-zEGAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBIWsUHKMy9gktYqmTh9D2fyB3xdZJAAKDKmsbmcCgSBZ-G7ktoEoVAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBI2sUHKc7egk91RNsaDfCFoXRzWG5AAKEKmsbmcCgSItaCITIK9qmAQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -75,7 +90,9 @@ PLACES = [
         "1 корпус, 2 этаж",
         "📚 Читальный зал №1",
         "Много мест, есть розетки.",
-        ["photos/bm_4a.jpg", "photos/bm_4b.jpg"],
+        ["AgACAgIAAxkBAAIBJWsUHLB_eLsfEOPRGZ5kzsgn6zPlAAKGKmsbmcCgSGVG7q6fEwcnAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBJ2sUHLSbbccfr052f-FQsi7QFQRtAAKHKmsbmcCgSEyNJEZ-3hcZAQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -83,7 +100,9 @@ PLACES = [
         "1 корпус, 2 этаж",
         "📚 Читальный зал №2",
         "Много мест, можно зарядить телефон.",
-        ["photos/bm_5a.jpg", "photos/bm_5b.jpg"],
+        ["AgACAgIAAxkBAAIBKWsUHLn0dH_res_ERE4ccDt5_t2HAAKIKmsbmcCgSHnXe5db0r7_AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBK2sUHL6aMj5B1trTutwbdZQKgut2AAKJKmsbmcCgSC2Q5mnC80KAAQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -92,7 +111,10 @@ PLACES = [
         "☕ Baggins Coffee",
         "🕘 Пн–Пт 8:00–19:00 · Сб 9:00–18:00 · Вс — выходной\n\n"
         "Можно купить перекусить или кофе/чай, уютно.",
-        ["photos/bm_6a.jpg", "photos/bm_6b.jpg", "photos/bm_6c.jpg"],
+        ["AgACAgIAAxkBAAIBLWsUHM5oF6ImaYu8Py0v6tltHR8mAAKLKmsbmcCgSBKaguG40vVOAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBL2sUHNkJEKafbXrgQWoKagfgEwtTAAKNKmsbmcCgSEskyUXeXxSDAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBMWsUHN2Vmt6IPh9yGMrDs9wME6uEAAKOKmsbmcCgSHKvBuswQS-XAQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -100,7 +122,10 @@ PLACES = [
         "1 корпус, 1 этаж",
         "🚪 Зона у входа",
         "Есть автомат с едой и банкоматы.",
-        ["photos/bm_7a.jpg", "photos/bm_7b.jpg", "photos/bm_7c.jpg"],
+        ["AgACAgIAAxkBAAIBM2sUHOOdsdTTr3gJGlH7tOCdSAvbAAKQKmsbmcCgSI-Yiqkuox73AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBNWsUHOil3tjxkUjXYTmezWK_gRc9AAKRKmsbmcCgSOgp-8hvss6sAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBN2sUHO2OIJXkwIbct-9KCl1_JdSbAAKSKmsbmcCgSP7c4ot2lrk6AQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -108,7 +133,10 @@ PLACES = [
         "2 корпус, 3 этаж",
         "🪑 Зона у лестницы",
         "Тихо, есть автомат с кофе, пару столиков, уютно.",
-        ["photos/bm_1a.jpg", "photos/bm_1b.jpg", "photos/bm_1c.jpg"],
+        ["AgACAgIAAxkBAAIBOWsUHPqc4aUkN7IousJCRh6RSjtTAAKTKmsbmcCgSBlfip-2ffsjAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBO2sUHP-MW7We_UWkrpeR1L2gU4HYAAKUKmsbmcCgSLGGmFcS7ad6AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBPWsUHQMXy1o8PzBGM_9H66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -116,7 +144,9 @@ PLACES = [
         "2 корпус, 2 этаж",
         "🚶 Зона у прохода",
         "Есть автомат с едой и кофе, тихо.",
-        ["photos/bm_2a.jpg", "photos/bm_2b.jpg"],
+        ["AgACAgIAAxkBAAIBP2sUHQfLSt3qJTQFUBMScQVSJAhZAAKWKmsbmcCgSI5cE6AN0I6KAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBQWsUHQvI4IbmF9fWMgABSRpZPQcdLwAClyprG5nAoEglz5S3cVB0vwEAAwIAA3kAAz0E
+"],
     ),
     (
         "morskaya",
@@ -124,7 +154,10 @@ PLACES = [
         "5 корпус, 2 этаж",
         "💻 Коворкинг",
         "Много мест, есть розетки, уютно, есть автомат с едой и кофе.",
-        ["photos/bm_8a.jpg", "photos/bm_8b.jpg", "photos/bm_8c.jpg"],
+        ["AgACAgIAAxkBAAIBQ2sUHRohklmF3ToMd2HI57lCYi05AAKYKmsbmcCgSFe047ltCZEVAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBRWsUHR8uFchM8EdbjiwV2PqWuZ1hAAKZKmsbmcCgSHxbrJYtDWP-AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBR2sUHSVzKFBkfTTkvNV9Im3FXhsFAAKaKmsbmcCgSHcQ7q01eyrdAQADAgADeQADPQQ
+"],
     ),
     (
         "morskaya",
@@ -133,7 +166,10 @@ PLACES = [
         "🍽 Столовая",
         "🕘 Пн–Пт 10:00–18:00 · Сб 10:00–16:00\n\n"
         "Много мест, можно купить перекусить.",
-        ["photos/bm_9a.jpg", "photos/bm_9b.jpg", "photos/bm_9c.jpg"],
+        ["AgACAgIAAxkBAAIBSWsUHSo--rSJMF1SoVaIKRGCy9ylAAKbKmsbmcCgSO3hLqXsWUXJAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBS2sUHTA_yuweVUEE_TtNqRtaENkEAAKcKmsbmcCgSN3rSvDI6lsfAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBTWsUHTUG4rZ0adx7CM9UuWZhkCcVAAKdKmsbmcCgSNC41A8mij15AQADAgADeQADPQQ
+"],
     ),
 
     # --- ГАСТЕЛЛО ---
@@ -143,7 +179,9 @@ PLACES = [
         "1 корпус, 1 этаж",
         "🚶 Место у прохода",
         "Есть автоматы с едой и кофе.",
-        ["photos/gst_1a.jpg", "photos/gst_1b.jpg"],
+        ["AgACAgIAAxkBAAIBT2sUHUz-n-CcV2UCGWwT3Jrc7gfqAAKeKmsbmcCgSBXOMXdWatrnAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBUWsUHVM1dUQWtZf-XEK74g2IN2rkAAKfKmsbmcCgSJF0lOa4S2nVAQADAgADeQADPQQ
+"],
     ),
     (
         "gastello",
@@ -151,7 +189,10 @@ PLACES = [
         "1 этаж у главной лестницы",
         "🍽 Столовая",
         "Много мест, есть автоматы с едой и кофе, можно купить поесть.",
-        ["photos/gst_2a.jpg", "photos/gst_2b.jpg", "photos/gst_2c.jpg"],
+        ["AgACAgIAAxkBAAIBU2sUHV2epxdQRArR6haqY0LHpigXAAKgKmsbmcCgSBhXNAKOxAPPAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBVWsUHWFbAjLSdv9oOLnaE-lx0O4vAAKhKmsbmcCgSMgKtU9I8K3oAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBV2sUHWaGDjzLAAENIE8VqSvHy3uRkQACoiprG5nAoEj3Ve-VQcmrVwEAAwIAA3kAAz0E
+"],
     ),
     (
         "gastello",
@@ -159,7 +200,10 @@ PLACES = [
         "1 корпус, 3 этаж",
         "🎮 Профком",
         "Есть розетки, микроволновка, можно поиграть в приставку.",
-        ["photos/gst_4a.jpg", "photos/gst_4b.jpg", "photos/gst_4c.jpg"],
+        ["AgACAgIAAxkBAAIBWWsUHXVjdl13v5PAz8dNDlth3hKnAAKkKmsbmcCgSJwhbq7MOtRUAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBW2sUHXvs8jGGiB5qWQ6GWS2x2353AAKlKmsbmcCgSCV6-S_ZB5k9AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBXWsUHYG1W7ulsUtz7c8C9k9_8mgCAAKmKmsbmcCgSAky6f1d6j3IAQADAgADeQADPQQ
+"],
     ),
     (
         "gastello",
@@ -168,7 +212,10 @@ PLACES = [
         "🚶 Зона у прохода",
         "Много мест, есть автомат с кофе, есть розетки и банкомат. "
         "Рядом есть пианино, на котором можно поиграть.",
-        ["photos/gst_3a.jpg", "photos/gst_3b.jpg", "photos/gst_3c.jpg"],
+        ["AgACAgIAAxkBAAIBX2sUHY3Ln9MLXbvts2do5HjT9GkcAAKnKmsbmcCgSHHOiTnrESQ4AQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBYWsUHZRTLRNHlHWijCRs9NXCK40gAAKoKmsbmcCgSHTZOgEsHGLAAQADAgADeQADPQQ
+", "AgACAgIAAxkBAAIBY2sUHZgwKnceY7mOGkMXWFyqKbGxAAKpKmsbmcCgSKijTYmNnylMAQADAgADeQADPQQ
+"],
     ),
 ]
 
