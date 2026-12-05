@@ -1,6 +1,7 @@
 import asyncio
 import os
 from datetime import datetime
+from aiogram.exceptions import TelegramBadRequest
 
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
@@ -82,16 +83,22 @@ async def choose_building(cb: CallbackQuery):
     places = await get_places_by_building(building)
 
     if not places:
-        await cb.message.edit_text(
-            "В этом корпусе пока нет добавленных мест 😔",
-            reply_markup=buildings_kb(),
-            parse_mode="HTML"
-        )
+        try:
+            await cb.message.edit_text(
+                "В этом корпусе пока нет добавленных мест 😔",
+                reply_markup=buildings_kb(),
+                parse_mode="HTML"
+            )
+        except TelegramBadRequest:
+            pass 
         await cb.answer()
         return
 
     text = f"<b>Корпус {BUILDING_NAMES.get(building, building)}</b>\n\nВыбери место отдыха:"
-    await cb.message.edit_text(text, reply_markup=places_kb(places), parse_mode="HTML")
+    try:
+        await cb.message.edit_text(text, reply_markup=places_kb(places), parse_mode="HTML")
+    except TelegramBadRequest:
+        pass
     await cb.answer()
 
 
@@ -302,6 +309,8 @@ async def get_photo_id(message: Message):
 
 async def main():
     await init_db()
+    from seed import seed
+    await seed()
     print("Бот запускается... Нажми Ctrl+C чтобы остановить.")
     await dp.start_polling(bot)
 
