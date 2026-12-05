@@ -302,6 +302,8 @@ async def get_photo_id(message: Message):
 
 async def main():
     await init_db()
+    from seed import seed
+    await seed()
     print("Бот запускается... Нажми Ctrl+C чтобы остановить.")
     await dp.start_polling(bot)
 
