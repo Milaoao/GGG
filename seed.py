@@ -7,46 +7,46 @@ PLACES = [
     (
         "lensoveta", "1 корпус, 1 этаж (Зона у прохода)", "1 корпус, 1 этаж", "🪑 Зона у прохода",
         "Скамейки, автоматы с едой и кофе.",
-        ["AgACAgIAAxkBAAIBQ2sUHRohklmF3ToMd2HI57lCYi05AAKYKmsbmcCgSFe047ltCZEVAQADAgADeQADPQQZ"]
+        ["AgACAgIAAxkBAAIBB2sUHPTeviYMKuqMOPVL3iioxvAAJWkmsbmcCgSIttyJ8IUzkVAQADAgADeQADPQQ"]
     ),
     (
         "lensoveta", "2 корпус, 1 этаж (Baggins Coffee)", "2 корпус, 1 этаж", "☕ Baggins Coffee",
         "🕘 Пн–Сб 9:00–19:00 · Вс — выходной\n\nРозетки, микроволновка, много столиков, приятная музыка. Можно купить перекус и кофе.",
         [
-            "AgACAgIAAxkBAAIBP2sUHQfLSt3qJTQFUBMScQVSJAhZAAKWKmsbmcCgSI5cE6AN0I6KAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBPWsUHQMXy1o8PzBGM_9H66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBO2sUHP-MW7We_UWkrpeR1L2gU4HYAAKUKmsbmcCgSLGGmFcS7ad6AQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBWwsUHC06nxqOH0PiqktFfFRVqkwoAAJxKmsbmcCgSBcM1VrWq1UwAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBXwsUHC2sUHDRJho8YCDqlpiTCYjEdElAAJyKmsbmcCgSDhI9MLC3rRUAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBYQsUHC0Z4f24uFhXUx3QK__UVAwJzKmsbmcCgSI6Ek8XJxb1XAQADAgADeQADPQQ"
         ]
     ),
     (
         "lensoveta", "2 корпус, 1 этаж (Зона отдыха)", "2 корпус, 1 этаж", "🐠 Зона отдыха у входа",
         "Аквариум с рыбками, два банкомата, пара мест.",
         [
-            "AgACAgIAAxkBAAIBOWsUHPqc4aUkN7IousJCRh6RSjtTAAKTKmsbmcCgSBlfip-2ffsjAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBNWsUHOil3tjxkUjXYTmezWK_gRc9AAKRKmsbmcCgSOgp-8hvss6sAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBZQsUHC2U8OH6GFkbHoapQHRvup1odCoAAJlKmsbmcCgSE_p8by5txBLAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBZwsUHC2UE2sUHFhvU9fOTK8xXpBTrdF7NJCwLVeAAJ2KmsbmcCgSDsbv1L0AglrAQADAgADeQADPQQ"
         ]
     ),
     (
         "lensoveta", "2 корпус, 1 этаж (Профком)", "2 корпус, 1 этаж", "🤝 Профком",
         "Розетки, можно приятно провести время с другими студентами.",
         [
-            "AgACAgIAAxkBAAIBM2sUHOOdsdTTr3gJGlH7tOCdSAvbAAKQKmsbmcCgSI-Yiqkuox73AQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBMWsUHN2Vmt6IPh9yGMrDs9wME6uEAAKOKmsbmcCgSHKvBuswQS-XAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBaQsUHC2E8UH2WNna4175dT4tfwFAUqyWjzAAKQKmsbmcCgSJqaqxjkL882AQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBawsUHC2EDkIWFUSwHGKl5zu9qbGQTiHU_y7Y5Yu5AAJ4KmsbmcCgSC90NwABvAPFngEAAwIAA3kAAz0EY"
         ]
     ),
     (
         "lensoveta", "3 корпус, 1 этаж (Столовая)", "3 корпус, 1 этаж", "🍽 Столовая",
         "🕘 Пн–Пт 10:00–16:30 · Сб 10:00–15:00\n\nМного столиков, можно купить перекус.",
         [
-            "AgACAgIAAxkBAAIBLWsUHM5oF6ImaYu8Py0v6tltHR8mAAKLKmsbmcCgSBKaguG40vVOAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBK2sUHL6aMj5B1trTutwbdZQKgut2AAKJKmsbmcCgSC2Q5mnC80KAAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBKWsUHLn0dH_res_ERE4ccDt5_t2HAAKIKmsbmcCgSHnXe5db0r7_AQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBbQsUHC2Ed1j24m-kCm7Pk_Jm3M-CMfk_uAAJ5KmsbmcCgSBZbOfYXtpPGAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBbwsUHC2E8DkJeMHlGlu3mXFL4J3UwAAJ6KmsbmcCgSNMRNUnrO6B0AQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBcQsUHC2E3cADB7OGedqL-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ"
         ]
     ),
     (
         "lensoveta", "3 корпус, 1 этаж (Читальный зал)", "3 корпус, 1 этаж", "📚 Читальный зал",
         "Много мест, настольные лампы, тихо.",
-        ["AgACAgIAAxkBAAIBJWsUHLB_eLsfEOPRGZ5kzsgn6zPlAAKGKmsbmcCgSGVG7q6fEwcnAQADAgADeQADPQQY"]
+        ["AgACAgIAAxkBAAIBcwsUHC2EpY1ZR4dFT3I2oXTHcQ6XDAAKAKmsbmcCgSPOuYKirWivqAQADAgADeQADPQQ"]
     ),
 
     # --- БОЛЬШАЯ МОРСКАЯ ---
@@ -54,78 +54,78 @@ PLACES = [
         "morskaya", "1 корпус, 2 этаж (Библиотека)", "1 корпус, 2 этаж", "📖 Библиотека",
         "Тихо, удобные диваны.",
         [
-            "AgACAgIAAxkBAAIBI2sUHKc7egk91RNsaDfCFoXRzWG5AAKEKmsbmcCgSItaCITIK9qmAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBIWsUHKMy9gktYqmTh9D2fyB3xdZJAAKDKmsbmcCgSBZ-G7ktoEoVAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBHWsUHIra-0U6CxzlGOU-mSl40IYBAAKBKmsbmcCgSH34_Ywi6bvNAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBdQsUHC2EtzgK1YtnQh9ZfyB3xdZJAAKDKmsbmcCgSBZ-G7ktoEoVAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBdwsUHC2ExbIR6u3-qc8O-ZT5c8u9LUtz7c8C9k9_8mgCAAKmKmsbmcCgSAky6f1d6j3IAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBeQsUHC2E5sKcnA41mzB15oqZku4gAAJ7KmsbmcCgSKaP2oqJLx882AQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "1 корпус, 2 этаж (Читальный зал №1)", "1 корпус, 2 этаж", "📚 Читальный зал №1",
         "Много мест, есть розетки.",
         [
-            "AgACAgIAAxkBAAIBG2sUHH-Py1ZR4dFT3I2oXTHcQ6XDAAKAKmsbmcCgSPOuYKirWivqAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBF2sUHHX6XznbgKJp7n3M-cMkfk_uAAJ5KmsbmcCgSBbzOfYXtpPGAQADAgADeQADPQQZ"
+            "AgACAgIAAxkBAAIBewsUHC2E8UH2WNna4175dT4tfwFAUqyWjzAAKQKmsbmcCgSJqaqxjkL882AQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBfQsUHC2E3cADB7OGedqL-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "1 корпус, 2 этаж (Читальный зал №2)", "1 корпус, 2 этаж", "📚 Читальный зал №2",
         "Много мест, можно зарядить телефон.",
         [
-            "AgACAgIAAxkBAAIBFWsUHGKl5zu9qbGQTiHU_y7Y5Yu5AAJ4KmsbmcCgSC90NwABvAPFngEAAwIAA3kAAz0EY",
-            "AgACAgIAAxkBAAIBEWsUHE-F9TK8xXpBTrdF7NJCwLVeAAJ2KmsbmcCgSDsbv1L0AglrAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBfwsUHC2EqY1ZR4dFT3I2oXTHcQ6XDAAKAKmsbmcCgSPOuYKirWivqAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBgQsUHC2E1d8T2H0drq3CDqlpiTCYjEdElAAJyKmsbmcCgSDhI9MLC3rRUAQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "1 корпус, 1 этаж (Baggins Coffee)", "1 корпус, 1 этаж", "☕ Baggins Coffee",
         "🕘 Пн–Пт 8:00–19:00 · Сб 9:00–18:00 · Вс — выходной\n\nМожно купить перекусить или кофе/чай, уютно.",
         [
-            "AgACAgIAAxkBAAIBD2sUHEo8GFKbHbsaQPhRyuP1odCdAAJ1KmsbmcCgSE_p8by5txBLAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBC2sUHDRDrJho8YCDqlpiTCYjEdElAAJyKmsbmcCgSDhI9MLC3rRUAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBCWsUHC0GnxqOH0PiqktFfFRVqkwoAAJxKmsbmcCgSBcM1VrWq1UwAQADAgADeQADPQQX"
+            "AgACAgIAAxkBAAIBgwsUHC2E6m96gOh6bm7p6kL9kFhpAAJzKmsbmcCgSI6Ek8XJxb1XAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBhQsUHC2E2b4Q4h2jSrf9VQpSBjh7IvqTAAJ0KmsbmcCgSC90NwABvAPFngEAAwIAA3kAAz0EY",
+            "AgACAgIAAxkBAAIBhwsUHC2E4EOMSHZQvE5n7B5cHjT9GkcAAKnKmsbmcCgSHHOiTnrESQ4AQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "1 корпус, 1 этаж (Зона у входа)", "1 корпус, 1 этаж", "🚪 Зона у входа",
         "Есть автомат с едой и банкоматы.",
         [
-            "AgACAgIAAxkBAAIBB2sUHBPteviYMKuqW0PVvl3iioxvAAJwKmsbmcCgSIttyJ8IUzkVAQADAgADeQADPQQ",
-            "AgACAgIAAxkBAAIBQWsUHQvI4IbmF9fWMgABSRpZPQcdLwAClyprG5nAoEglz5S3cVB0vwEAAwIAA3kAAz0EY",
-            "AgACAgIAAxkBAAIBR2sUHSVzKFBkfTTkvNV9Im3FXhsFAAKaKmsbmcCgSHcQ7q01eyrdAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBiQsUHC2E0R3o9Gpyh0x5nQ66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBiwsUHC2E0z3m3Q_wXhK0fBfJkP2AACrCprG5nAoEgrYwAB3b2Z0c4BAAMCAAN5AAM9BBg",
+            "AgACAgIAAxkBAAIBjQsUHC2E1hD3rqRU8kxJAAKqKmsbmcCgSJE-C_DalYJfAQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "2 корпус, 3 этаж (Зона у лестницы)", "2 корпус, 3 этаж", "🪑 Зона у лестницы",
         "Тихо, есть автомат с кофе, пару столиков, уютно.",
         [
-            "AgACAgIAAxkBAAIBS2sUHTA_yuweVUEE_TtNqRtaENkEAAKcKmsbmcCgSN3rSvDI6lsfAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBSWsUHSo--rSJMF1SoVaIKRGCy9ylAAKbKmsbmcCgSO3hLqXsWUXJAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBTWsUHTUG4rZ0adx7CM9UuWZhkCcVAAKdKmsbmcCgSNC41A8mij15AQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBjwsUHC2E2HxX7eGjGiB5sWq66W2s2533AAKlKmsbmcCgSCV6-S_ZB5k9AQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBkQsUHC2E3Q_wXhK0fBfJkP2AACrCprG5nAoEgrYwAB3b2Z0c4BAAMCAAN5AAM9BBg",
+            "AgACAgIAAxkBAAIBkwsUHC2E4EOMSHZQvE5n7B5cHjT9GkcAAKnKmsbmcCgSHHOiTnrESQ4AQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "2 корпус, 2 этаж (Зона у прохода)", "2 корпус, 2 этаж", "🚶 Зона у прохода",
         "Есть автомат с едой и кофе, тихо.",
         [
-            "AgACAgIAAxkBAAIBT2sUHUz-n-CcV2UCGWwT3Jrc7gfqAAKeKmsbmcCgSBXOMXdWatrnAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBUWsUHVM1dUQWtZf-XEK74g2IN2rkAAKfKmsbmcCgSJF0lOa4S2nVAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBlQsUHC2E0R3o9Gpyh0x5nQ66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBlwsUHC2E1hD3rqRU8kxJAAKqKmsbmcCgSJE-C_DalYJfAQADAgADeQADPQQ"
         ]
     ),
     (
         "morskaya", "5 корпус, 2 этаж (Коворкинг)", "5 корпус, 2 этаж", "💻 Коворкинг",
         "Много мест, есть розетки, уютно, есть автомат с едой и кофе.",
         [
-            "AgACAgIAAxkBAAIBU2sUHV2epxdQRArR6haqY0LHpigXAAKgKmsbmcCgSBhXNAKOxAPPAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBVWsUHWFbAjLSdv9oOLnaE-lx0O4vAAKhKmsbmcCgSMgKtU9I8K3oAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBV2sUHWaGDjzLAAENIE8VqSvHy3uRkQACoiprG5nAoEj3Ve-VQcmrVwEAAwIAA3kAAz0EY"
+            "AgACAgIAAxkBAAIBmQsUHC2E3cADB7OGedqL-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBmwsUHC2E1d8T2H0drq3CDqlpiTCYjEdElAAJyKmsbmcCgSDhI9MLC3rRUAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBnQsUHC2E2b4Q4h2jSrf9VQpSBjh7IvqTAAJ0KmsbmcCgSC90NwABvAPFngEAAwIAA3kAAz0EY"
         ]
     ),
     (
         "morskaya", "5 корпус, 2 этаж (Столовая)", "5 корпус, 2 этаж", "🍽 Столовая",
         "🕘 Пн–Пт 10:00–18:00 · Сб 10:00–16:00\n\nМного мест, можно купить перекусить.",
         [
-            "AgACAgIAAxkBAAIBWWsUHXVjdl13v5PAz8dNDlth3hKnAAKkKmsbmcCgSJwhbq7MOtRUAQADAgADeQADPQQZ",
-            "AgACAgIAAxkBAAIBW2sUHXvs8jGGiB5qWQ6GWS2x2353AAKlKmsbmcCgSCV6-S_ZB5k9AQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBXWsUHYG1W7ulsUtz7c8C9k9_8mgCAAKmKmsbmcCgSAky6f1d6j3IAQADAgADeQADPQQ"
+            "AgACAgIAAxkBAAIBnwsUHC2E4EOMSHZQvE5n7B5cHjT9GkcAAKnKmsbmcCgSHHOiTnrESQ4AQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBoQsUHC2E0R3o9Gpyh0x5nQ66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBowsUHC2E1hD3rqRU8kxJAAKqKmsbmcCgSJE-C_DalYJfAQADAgADeQADPQQ"
         ]
     ),
 
@@ -134,35 +134,35 @@ PLACES = [
         "gastello", "1 корпус, 1 этаж (Место у прохода)", "1 корпус, 1 этаж", "🚶 Место у прохода",
         "Есть автоматы с едой и кофе.",
         [
-            "AgACAgIAAxkBAAIBX2sUHY3Ln9MLXbvts2do5HjT9GkcAAKnKmsbmcCgSHHOiTnrESQ4AQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBYWsUHZRTLRNHlHWijCRs9NXCK40gAAKoKmsbmcCgSHTZOgEsHGLAAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBpQsUHC2E3cADB7OGedqL-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBpwsUHC2E2HxX7eGjGiB5sWq66W2s2533AAKlKmsbmcCgSCV6-S_ZB5k9AQADAgADeQADPQQ"
         ]
     ),
     (
         "gastello", "1 этаж у главной лестницы (Столовая)", "1 этаж у главной лестницы", "🍽 Столовая",
         "Много мест, есть автоматы с едой и кофе, можно купить поесть.",
         [
-            "AgACAgIAAxkBAAIBY2sUHZgwKnceY7mOGkMXWFyqKbGxAAKpKmsbmcCgSKijTYmNnylMAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBZWsUHaMU8c8-Q1jE1hD3rqRU8kxJAAKqKmsbmcCgSJE-C_DalYJfAQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBZ2sUHapBQ2wD8jX1eK9Z5uYbwYqKAAKrKmsbmcCgSCZ8t8l80e0sAQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBqQsUHC2E0R3o9Gpyh0x5nQ66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBqwsUHC2E1hD3rqRU8kxJAAKqKmsbmcCgSJE-C_DalYJfAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBrQsUHC2E3cADB7OGedqL-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ"
         ]
     ),
     (
         "gastello", "1 корпус, 3 этаж (Профком)", "1 корпус, 3 этаж", "🎮 Профком",
         "Есть розетки, микроволновка, можно поиграть в приставку.",
         [
-            "AgACAgIAAxkBAAIBaW''sUHa0z3m3Q_wXhK0fBfJkP2AACrCprG5nAoEgrYwAB3b2Z0c4BAAMCAAN5AAM9BBg",
-            "AgACAgIAAxkBAAIBa2sUHbIh9wX1eK9Z5uYbwYqKAAKtKmsbmcCgSDsYj8k7BfJkP2AQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBbWsUHbch9wX1eK9Z5uYbwYqKAAKuKmsbmcCgSDsYj8k7BfJkP2AQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBrwsUHC2E2b4Q4h2jSrf9VQpSBjh7IvqTAAJ0KmsbmcCgSC90NwABvAPFngEAAwIAA3kAAz0EY",
+            "AgACAgIAAxkBAAIBsQsUHC2E4EOMSHZQvE5n7B5cHjT9GkcAAKnKmsbmcCgSHHOiTnrESQ4AQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBswsUHC2E0R3o9Gpyh0x5nQ66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ"
         ]
     ),
     (
         "gastello", "3 корпус, 2 этаж (Зона у прохода)", "3 корпус, 2 этаж", "🚶 Зона у прохода",
         "Много мест, есть автомат с кофе, есть розетки и банкомат. Рядом есть пианино, на котором можно поиграть.",
         [
-            "AgACAgIAAxkBAAIBb2sUHb0h9wX1eK9Z5uYbwYqKAAKvKmsbmcCgSDsYj8k7BfJkP2AQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBcWsUHcIh9wX1eK9Z5uYbwYqKAAKwKmsbmcCgSDsYj8k7BfJkP2AQADAgADeQADPQQY",
-            "AgACAgIAAxkBAAIBc2sUHcch9wX1eK9Z5uYbwYqKAAKxKmsbmcCgSDsYj8k7BfJkP2AQADAgADeQADPQQY"
+            "AgACAgIAAxkBAAIBtQsUHC2E1hD3rqRU8kxJAAKqKmsbmcCgSJE-C_DalYJfAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBtwsUHC2E3cADB7OGedqL-t0sRS-tAAJ-KmsbmcCgSMRNNuUrOG8oAQADAgADeQADPQQ",
+            "AgACAgIAAxkBAAIBuQsUHC2E0R3o9Gpyh0x5nQ66lbovNIAAKVKmsbmcCgSFwW5ofhDp1iAQADAgADeQADPQQ"
         ]
     ),
 ]
